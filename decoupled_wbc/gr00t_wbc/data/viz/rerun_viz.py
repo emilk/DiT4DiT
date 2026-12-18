@@ -35,8 +35,8 @@ class RerunViz:
             tensor_keys: List of tensor keys to plot
             in_docker: Whether running inside Docker container. If in docker,
                 forward data to outside of the container to be rendered.
-                Use `rerun --port 9876` to visualize. Expecting rerun-cli 0.46.0 outside of docker,
-                matching rerun-sdk 0.46.0 inside docker.
+                Use `rerun --port 9876` to visualize. Expecting rerun-cli 0.47.0 outside of docker,
+                matching rerun-sdk 0.47.0 inside docker.
         """
         self.app_name = app_name
         self.memory_limit = memory_limit

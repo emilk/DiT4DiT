@@ -38,7 +38,7 @@ dependencies = [
     "meshcat",
     "meshcat-shapes",
     "onnxruntime",
-    "rerun-sdk[numpy1]==0.46.0",
+    "rerun-sdk[numpy1]==0.47.0",
     "pygame",
     "sshkeyboard",
     "msgpack",
