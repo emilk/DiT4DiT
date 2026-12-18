@@ -56,7 +56,7 @@ class RerunViz:
             rr.spawn(memory_limit=self.memory_limit, port=self.port, connect=True)
         else:
             # forward data to outside of the docker container
-            rr.connect_grpc(f"rerun+http://127.0.0.1:{self.port}/proxy")
+            rr.connect_grpc(f"rerun+http://127.0.0.1:{self.port}/relay")
         self._create_blueprint()
 
     def _create_blueprint(self):
